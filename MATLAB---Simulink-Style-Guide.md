@@ -11,4 +11,4 @@ Simulink models inputs and outputs should be labeled with the symbol of the para
 
 Any constants required for the model should be saved either in the model workspace or a linked data dictionary.
 
-Models should be accompanied by a wiki page of the same name that includes a brief description of the model, a description of the input and output signals, revision history, assumptions, and additional notes. See [Model Template](https://github.com/Carleton-MFWF/MFWF-FDC/wiki/Model-Template).
+Models should be accompanied by a wiki page of the same name that includes a brief description of the model, a description of the input and output signals, revision history, assumptions, and additional notes. See [Model Page Template](https://github.com/Carleton-MFWF/MFWF-FDC/wiki/Model-Page-Template).
