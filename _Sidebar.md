@@ -1,3 +1,3 @@
-# [Home](Home)
-## Models
-### [Model Page Template](Model-Page-Template)
+[Home](Home)
+Models
+- [Model Page Template](Model-Page-Template)
