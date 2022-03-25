@@ -18,6 +18,17 @@
 - Once all members approve of the pull request, the pull request can be completed which will merge the feature branch into main.
 - Make sure to delete your feature branch afterwards to keep repo tidy.
 
+# Tips
+## Atomic Commits
+- Make sure to keep commits as atomic as possible, try to only commit one change at a time.
+- This adds more traceability and can allow easier reverts.
+
+## Accidental Unfunctional Changes
+- Avoid committing changes to files unaffected by your change. 
+- This is common in some of the top-level block files where accidentally moving a route or changing the zoom can get saved as a new change.
+- Saving unneeded changes increases to chance of running into merge conflicts.
+- To avoid this always check the modified files in your MATLAB project before making your commit to ensure only the files you want to change have been modified. 
+
 # Resources
 https://www.mathworks.com/help/matlab/source-control.html
 
