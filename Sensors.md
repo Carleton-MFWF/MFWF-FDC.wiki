@@ -2,11 +2,7 @@
 
 ## Description
 The sensor model simulates the installed sensors on the MFWF and adds noise and error due to sensor limitations to the flyer's controller inputs. 
-The sensor model is made up two main sensors, the 9DOF inertial measurement unit (IMU) and the time of flight (ToF) sensor. 
-
-### IMU
-
-### ToF
+The sensor model is made up two main sensors, the [9DOF inertial measurement unit (IMU)](IMU) and the time of [flight (ToF) sensor](ToF). 
 
 ## Limitations
 [Assumptions or limitations of model]
@@ -34,15 +30,18 @@ Values are in m.
 #### sensor_meas.x, y, z - Measured position
 Measured position of MFWF in inertial frame. Values in m.
 
-#### [port label] - port name
-[port description]
+#### sensor_meas.Vx, Vy, Vz - Measured velocity
+Measured velocity of MFWF in inertial frame. Values in m/s.
 
-#### [port label] - port name
-[port description]
+#### sensor_meas.phi, theta, psi - Measured Attitude
+Measured attitude of MFWF using Euler angles. Values in rad.
+
+#### sensor_meas.p, q, r - Measured angular rates
+Measured angular rates of MFWF in body frame. Values in rad/s.
 
 ## Constants
 ### [constant name]
-[constant decription]
+[constant description]
 
 ## Theory
 [Discussion of any theory used in model]
