@@ -8,19 +8,19 @@
 ## Ports
 
 ### Input
-#### [port label] - [port name]
+#### `[port label]` - [port name]
 [port description]
-#### [port label] - [port name]
+#### `[port label]` - [port name]
 [port description]
 
 ### Output
-#### [port label] - port name
+#### `[port label]` - port name
 [port description]
-#### [port label] - port name
+#### `[port label]` - port name
 [port description]
 
 ## Constants
-### [constant name]
+### `[constant name]`
 [constant decription]
 
 ## Theory
