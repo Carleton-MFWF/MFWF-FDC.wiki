@@ -3,7 +3,8 @@
 ## Description
 Simulation of main DC motor and controlling servo actuators to approximate response from controller commands.
 
-![test](/img/motor_model.png)
+[[/img/motor_model.png]]
+
 ## Ports
 
 ### Input
