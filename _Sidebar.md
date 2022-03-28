@@ -5,6 +5,7 @@
 - Models
     - [Model Page Template](Model-Page-Template)
     - Plant
+        - [Motor Model](Motor-Model)
         - [Aero Model](Aero-Model)
     - [Sensors](Sensors)
         - [IMU](IMU)
