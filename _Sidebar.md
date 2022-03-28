@@ -9,10 +9,13 @@
         - [DC Motor Model](DC-Motor-Model)
         - [Servo Motor Model](Servo-Motor-Model)
     - [Aero Model](Aero-Model)
+    - [Rigid Body Model](Rigid-Body-Model)
 - [Sensors](Sensors)
     - [IMU](IMU)
     - [ToF](ToF)
 - [Controller](Controller)
+   - [Outer Loop](Outer-Loop)
+   - [Inner Loop](Inner-Loop)
 - [Reference](Reference)
 - [Visualization](Visualization)
 
