@@ -1,6 +1,6 @@
 Description
 
-[Breif description of model]
+[test]
 Limitations
 
 [Assumptions or limitations of model]
