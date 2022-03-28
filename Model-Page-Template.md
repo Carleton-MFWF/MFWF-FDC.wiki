@@ -26,5 +26,8 @@
 ## Theory
 [Discussion of any theory used in model]
 
+## Future Work
+[Any future work that needs to done]
+
 ## References
 [List of references]
