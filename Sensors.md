@@ -2,7 +2,7 @@
 
 ## Description
 The sensor model simulates the installed sensors on the MFWF and adds noise and error due to sensor limitations to the flyer's controller inputs. 
-The sensor model is made up two main sensors, the [9DOF inertial measurement unit (IMU)](IMU) and the time of [flight (ToF) sensor](ToF). 
+The sensor model is made up two main sensors, the [9DOF inertial measurement unit (IMU)](IMU) and the [time of flight (ToF) sensor](ToF). 
 
 ## Limitations
 [Assumptions or limitations of model]
