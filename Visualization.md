@@ -1,33 +1,26 @@
-# [Model Name]
+# Visualization
 
 ## Description
-[Breif description of model]
+Visualization of MFWF flight such as flyer flight path, controller output, and sensor output.
+Includes scope blocks in one consolidated place for viewing. Also includes 3D animation. 
 
-## Limitations
-[Assumptions or limitations of model]
+**Note:** 3D animation slows simulation considerably so only keep commented out when not in use).
+
 ## Ports
 
 ### Input
-#### [port label] - [port name]
-[port description]
-#### [port label] - [port name]
-[port description]
+#### Control - Control signals
+Set points for the MFWF
 
-### Output
-#### [port label] - port name
-[port description]
-#### [port label] - port name
-[port description]
+#### Controller_Output - Controller output
+Controller signals to MFWF actuators.
 
-## Constants
-### [constant name]
-[constant decription]
+#### Motor_Output - Motor output
+Motor response from control signals.
 
-## Theory
-[Discussion of any theory used in model]
+#### 6DOF - Rigid Body Output
+Position, velocity, angular rate etc. outputs from rigid body model.
 
-## Future Work
-[Any future work that needs to done]
+#### Sensor - sensor output
+Measured position, velocity, angular rate etc. from sensor model.
 
-## References
-[List of references]
