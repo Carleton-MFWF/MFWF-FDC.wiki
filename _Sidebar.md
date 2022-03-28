@@ -5,6 +5,7 @@
 - Models
     - [Model Page Template](Model-Page-Template)
     - Plant
+        - Aerodynamic Model (Aero Model)
     - [Sensors](Sensors)
     - Controller
 
