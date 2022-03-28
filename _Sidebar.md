@@ -4,7 +4,7 @@
 
 **Models**
 - [Model Page Template](Model-Page-Template)
-- Plant
+- [Plant](Plant)
     - [Motor Model](Motor-Model)
         - [DC Motor Model](DC-Motor-Model)
         - [Servo Motor Model](Servo-Motor-Model)
