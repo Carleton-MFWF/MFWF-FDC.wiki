@@ -1,4 +1,4 @@
-# [Model Name]
+# Sensor Model
 
 ## Description
 [Breif description of model]
