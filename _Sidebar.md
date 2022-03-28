@@ -6,8 +6,8 @@
 - [Model Page Template](Model-Page-Template)
 - Plant
     - [Motor Model](Motor-Model)
-        -[DC Motor Model](DC-Motor-Model)
-        -[Servo Motor Model](Servo-Motor-Model)
+        - [DC Motor Model](DC-Motor-Model)
+        - [Servo Motor Model](Servo-Motor-Model)
     - [Aero Model](Aero-Model)
 - [Sensors](Sensors)
     - [IMU](IMU)
