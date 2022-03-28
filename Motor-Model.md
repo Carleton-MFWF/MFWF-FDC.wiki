@@ -1,10 +1,8 @@
 # Motor Model
 
 ## Description
-[Breif description of model]
+Simulation of main DC motor and controlling servo actuators to approximate response from controller commands.
 
-## Limitations
-[Assumptions or limitations of model]
 ## Ports
 
 ### Input
@@ -34,7 +32,4 @@ Actual position of the roll servo in degrees.
 Actual position of the yaw servo in degrees.
 
 ## Future Work
-[Any future work that needs to done]
-
-## References
-[List of references]
+- Implementation of linear servo models if required to match flapping mechanism team design.
