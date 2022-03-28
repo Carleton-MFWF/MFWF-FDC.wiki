@@ -12,8 +12,9 @@
 - [Sensors](Sensors)
     - [IMU](IMU)
     - [ToF](ToF)
-- Controller
-
+- [Controller](Controller)
+- [Reference](Reference)
+- [Visualization](Visualization)
 
 
 
