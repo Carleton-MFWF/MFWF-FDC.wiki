@@ -1,5 +1,6 @@
 # Motor Model
-[[/img/motor_model.png]]
+![motor model](../img/motor_model.png)
+
 ## Description
 Simulation of main DC motor and controlling servo actuators to approximate response from controller commands.
 
