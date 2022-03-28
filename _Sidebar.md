@@ -4,4 +4,10 @@
 
 - Models
     - [Model Page Template](Model-Page-Template)
+    - Plant
+    - [Sensors](Sensors)
+    - Controller
+
+
+
 
