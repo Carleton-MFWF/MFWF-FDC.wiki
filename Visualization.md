@@ -9,18 +9,18 @@ Includes scope blocks in one consolidated place for viewing. Also includes 3D an
 ## Ports
 
 ### Input
-#### Control - Control signals
+#### `Control` - Control signals
 Set points for the MFWF
 
-#### Controller_Output - Controller output
+#### `Controller_Output` - Controller output
 Controller signals to MFWF actuators.
 
-#### Motor_Output - Motor output
+#### `Motor_Output` - Motor output
 Motor response from control signals.
 
-#### 6DOF - Rigid Body Output
+#### `6DOF` - Rigid Body Output
 Position, velocity, angular rate etc. outputs from rigid body model.
 
-#### Sensor - sensor output
+#### `Sensor` - sensor output
 Measured position, velocity, angular rate etc. from sensor model.
 
