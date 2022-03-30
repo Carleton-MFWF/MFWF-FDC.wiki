@@ -1,7 +1,7 @@
 # Servo Motor
 
 ## Description
-Approximation of servo motor controlled with a potentiometer. Transfer function of servo motor estimated from experimental data of servo response.
+Approximation of servo motor controlled with a potentiometer for MFWF pitch, roll, and yaw actuators. Transfer function of servo motor estimated from experimental data of servo response.
 
 
 ## Limitations
