@@ -1,7 +1,7 @@
-# [Model Name]
+# DC Motor
 
 ## Description
-[Breif description of model]
+Approximation of DC motor with electronic speed controller (ESC) that takes a target flapping frequency as a command outputs the actual flapping frequency generated from motor. 
 
 ## Limitations
 * Currently all constant values are approximate placeholders and do not reflect motor selected for MFWF. 
