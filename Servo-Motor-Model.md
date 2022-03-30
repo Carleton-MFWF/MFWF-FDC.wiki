@@ -1,5 +1,5 @@
 # Servo Motor
-
+![servo model](img/servo_model.png)
 ## Description
 Approximation of servo motor controlled with a potentiometer for MFWF pitch, roll, and yaw actuators. Transfer function of servo motor estimated from experimental data of servo response.
 
