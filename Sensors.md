@@ -39,11 +39,5 @@ Measured attitude of MFWF using Euler angles. Values in rad.
 #### `sensor_meas.p, q, r` - Measured angular rates
 Measured angular rates of MFWF in body frame. Values in rad/s.
 
-## Theory
-[Discussion of any theory used in model]
-
 ## Future Work
 [Any future work that needs to done]
-
-## References
-[List of references]
