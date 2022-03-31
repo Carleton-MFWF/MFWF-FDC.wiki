@@ -9,6 +9,7 @@
         - [DC Motor Model](DC-Motor-Model)
         - [Servo Motor Model](Servo-Motor-Model)
     - [Aero Model](Aero-Model)
+        - [Flapping Parameters](Flapping-Parameters)
     - [Rigid Body Model](Rigid-Body-Model)
 - [Sensors](Sensors)
     - [IMU](IMU)
