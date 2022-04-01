@@ -31,33 +31,11 @@ The aerodynamic model simulates the flapping wings of the MFWF. Flapping paramet
 
 #### `sparLength` - Length of the wing spar [m]
 
-#### `forceCorrectionFactor` - Ratio of true wing area to idealized rectangular wing area
+#### `forceCorrectionFactor` - Ratio of true wing area to idealized rectangular wing area [unitless]
 
+## Theory
+Relevant theory is discussed in the documentation for each subsystem.
 
+## Future Work
+In order to generate the forces and moments caused by wing root actuation, empirical correlations from the KU-Beetle are used. While this is a sufficient method of control for the simulation, a native method of modelling the effects of wing root actuation should be developed. Some thoughts and ideas regarding implementation of wing root actuation into the model are provided in the [FUTURE WORK DOCUMENT].
 
-[Assumptions or limitations of model]
-Ports
-Input
-[port label] - [port name]
-
-[port description]
-[port label] - [port name]
-
-[port description]
-Output
-[port label] - port name
-
-[port description]
-[port label] - port name
-
-[port description]
-Constants
-[constant name]
-
-[constant decription]
-Theory
-
-[Discussion of any theory used in model]
-References
-
-[List of references]
