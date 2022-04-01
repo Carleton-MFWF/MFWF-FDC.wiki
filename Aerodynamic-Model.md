@@ -31,6 +31,8 @@ The aerodynamic model simulates the flapping wings of the MFWF. Flapping paramet
 
 #### `sparLength` - Length of the wing spar [m]
 
+#### `forceCorrectionFactor` - Ratio of true wing area to idealized rectangular wing. Corrects for overestimated forces resulting from rectangular wing assumption.
+
 [Assumptions or limitations of model]
 Ports
 Input
