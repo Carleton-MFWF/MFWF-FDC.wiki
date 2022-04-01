@@ -10,9 +10,17 @@ asdf
 
 ### Inputs
 
+#### `flappingFrequency` - Motor flapping frequency [rad/s]
+
+#### `chordLength` - Length of the wing chord [m]
+
+#### `sparLength` - Length of the wing spar [m]
+
 ### Outputs
 
-## Constants
+#### `aerodynamicForces` - 3x1 force vector [N]
+
+#### `aerodynamicMoments` - 3x1 moment vector [N]
 
 ## Theory
 
