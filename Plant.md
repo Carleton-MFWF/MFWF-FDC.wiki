@@ -8,7 +8,7 @@ The subsystems in the plant are subject to numerous simplifying assumptions that
 
 ## Ports
 
-### Input
+### Inputs
 
 #### `motor_input.flapping_freq` - Commanded flapping frequency [rad/s]
 Flapping frequency commanded by the controller
