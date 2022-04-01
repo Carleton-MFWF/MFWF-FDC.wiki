@@ -8,7 +8,7 @@
     - [Motor Model](Motor-Model)
         - [DC Motor Model](DC-Motor-Model)
         - [Servo Motor Model](Servo-Motor-Model)
-    - [Aero Model](Aero-Model)
+    - [Aerodynamic Model](Aerodynamic-Model)
         - [Cycle Averaged Model](Cycle-Averaged-Model)
         - [Time Varying Model](Time-Varying-Model)
         - [Control Model](Control-Model)
