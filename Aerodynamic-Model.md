@@ -23,7 +23,7 @@ The aerodynamic model simulates the flapping wings of the MFWF. Flapping paramet
 
 #### `wingMoments` - 3x1 moment vector [Nm]
 
-### Constants
+## Constants
 
 #### `wing_alpha` - Angle of attack of the wing measured from the z-axis [rad]
 
@@ -31,7 +31,9 @@ The aerodynamic model simulates the flapping wings of the MFWF. Flapping paramet
 
 #### `sparLength` - Length of the wing spar [m]
 
-#### `forceCorrectionFactor` - Ratio of true wing area to idealized rectangular wing. Corrects for overestimated forces resulting from rectangular wing assumption.
+#### `forceCorrectionFactor` - Ratio of true wing area to idealized rectangular wing area
+
+
 
 [Assumptions or limitations of model]
 Ports
