@@ -10,7 +10,7 @@
         - [Servo Motor Model](Servo-Motor-Model)
     - [Aerodynamic Model](Aerodynamic-Model)
         - [Cycle Averaged Model](Cycle-Averaged-Model)
-        - [Time Varying Model](Time-Varying-Model)
+        - [Time Dependent Model](Time-Dependent-Model)
         - [Control Model](Control-Model)
     - [Rigid Body Model](Rigid-Body-Model)
 - [Sensors](Sensors)
