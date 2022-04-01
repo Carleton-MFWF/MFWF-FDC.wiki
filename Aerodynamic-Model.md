@@ -9,7 +9,27 @@ The aerodynamic model simulates the flapping wings of the MFWF. Flapping paramet
 
 ### Inputs
 
-#### `flapFreq_flapping_Freq`
+#### `flapFreq_flapping_Freq` - Motor flapping frequency [rad/s]
+
+#### `flapFreq_pitch` - Servo pitch angle [deg]
+
+#### `flapFreq_roll` - Servo pitch angle [deg]
+
+#### `flapFreq_yaw` - Servo yaw angle [deg]
+
+### Outputs
+
+#### `wingForces` - 3x1 force vector [N]
+
+#### `wingMoments` - 3x1 moment vector [Nm]
+
+### Constants
+
+#### `wing_alpha` - Angle of attack of the wing measured from the z-axis [rad]
+
+#### `chordLength` - Length of the wing chord [m]
+
+#### `sparLength` - Length of the wing spar [m]
 
 [Assumptions or limitations of model]
 Ports
