@@ -29,15 +29,3 @@ The actual motor speed of the MFWF
 
 #### `6dof` - Bus containing 6DOF information of the MFWF
 The 6DOF (6 Degrees of Freedom) bus contains all spatial information about the MFWF. The 6 degrees of freedom are (x,y,z,roll,pitch,yaw). The accelerations and velocities of these parameters are contained within the bus as well.
-
-## Constants
-Constants are described where used
-
-## Theory
-Theory is described where used
-
-## Future Work
-Future work is described where used
-
-## References
-N/A
