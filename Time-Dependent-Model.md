@@ -1,7 +1,9 @@
 # Time Dependent Model
 
 ## Description
-The time dependent aerodynamic model simulates the flapping wings of the MFWF to generate the aerodynamic forces and moments.
+The time dependent aerodynamic model simulates the flapping wings of the MFWF to generate the aerodynamic forces and moments. 
+
+$ e = 1 $
 
 ## Limitations
 asdf
