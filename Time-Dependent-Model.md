@@ -1,7 +1,7 @@
-# Time Varying Model
+# Time Dependent Model
 
 ## Description
-asdf
+The time dependent aerodynamic model simulates the flapping wings of the MFWF to generate the aerodynamic forces and moments.
 
 ## Limitations
 asdf
