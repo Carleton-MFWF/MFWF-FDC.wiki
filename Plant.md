@@ -22,7 +22,7 @@ MFWF yaw commanded by the controller
 #### `motor_input.roll` - Commanded roll [deg]
 MFWF roll commanded by the controller
 
-### Output
+### Outputs
 
 #### `motor_output` - True motor speed [rad/s]
 The actual motor speed of the MFWF
