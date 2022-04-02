@@ -15,6 +15,7 @@
         - [Time Dependent Model](Time-Dependent-Model)
             - [Flapping Parameters](Flapping-Parameters)
             - [Wing Forces](Wing-Forces)
+                - [Left/Right Wing](Left/Right-Wing)
             - [Wing Moments](Wing-Moments)
         - [Control Model](Control-Model)
     - [Rigid Body Model](Rigid-Body-Model)
