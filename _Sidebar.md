@@ -14,6 +14,8 @@
         - [Cycle Averaged Model](Cycle-Averaged-Model)
         - [Time Dependent Model](Time-Dependent-Model)
             - [Flapping Parameters](Flapping-Parameters)
+            - [Wing Forces](Wing-Forces)
+            - [Wing Moments](Wing-Moments)
         - [Control Model](Control-Model)
     - [Rigid Body Model](Rigid-Body-Model)
 - [Sensors](Sensors)
