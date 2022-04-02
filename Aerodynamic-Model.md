@@ -38,5 +38,5 @@ Relevant limitations are discussed in the documentation for each subsystem.
 Relevant theory is discussed in the documentation for each subsystem.
 
 ## Future Work
-In order to generate the forces and moments caused by wing root actuation, empirical correlations from the KU-Beetle are used. While this is a sufficient method of control for the simulation, a native method of modelling the effects of wing root actuation should be developed. Some thoughts and ideas regarding implementation of wing root actuation into the model are provided in the [FUTURE WORK DOCUMENT].
+In order to generate the forces and moments caused by wing root actuation, empirical correlations from the KU-Beetle are used. While this is a sufficient method of control for the simulation, a native method of modelling the effects of wing root actuation should be developed. Some thoughts and ideas regarding implementation of wing root actuation into the model are provided in the [FUTURE WORK DOCUMENT] and the documentation of the time dependent model.
 
