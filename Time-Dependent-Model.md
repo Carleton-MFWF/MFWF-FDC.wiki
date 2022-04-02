@@ -31,5 +31,8 @@ In order to model the aerodynamic behaviour of the MFWF's wings, a number of sim
 The primary framework used to develop this model is a version of blade element theory as implemented by Sigthorsson, Oppenheimer and Doman [1]. Their work was adapted to accommodate the differences in flapping and control between their subject flyer and our MFWF. In essence, the lift and drag forces are found for infinitesimal sections of the wing surface and then integrated over the wing to find the total forces. These forces are then used in conjunction with the MFWF dimensions to find the moments.
 
 ## Future Work
+The architecture of this model leaves room for many improvements that can increase its accuracy. Multiple improvements were identified throughout the first year of the project that are not yet implemented. These improvements generally serve to improve or eliminate the simplifying assumptions made in this model. 
+* Addition of wing chord variation along the spar of the wing. By changing c from a constant to a function c(r) (see wing forces documentation), the true shape of the wing could be used in the simulation. This would eliminate the rectangular wing assumption and remove the need for the force correction factor. 
+* Addition of angle of attack variation along the wing. This can mean variation along the spar of the wing, the chord of the wing, or both. While likely more challenging to implement than wing chord variation, this would eliminate the rigid wing assumption and allow for more dynamic force generation over the wing surface. Our initial thoughts are that this would likely need to be done in conjunction with the wings and test stand team in order to retrieve realistic measurements of wing deformation and camber during flapping.
 
 ## References
