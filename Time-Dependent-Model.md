@@ -9,6 +9,7 @@ In order to model the aerodynamic behaviour of the MFWF's wings, a number of sim
 * The wings are rectangular (Note that this assumption is corrected by the Force Correction Factor)
 * Angle of attack is constant along the wing
 * The velocity of the air over the wing (the free-stream velocity) is equal and opposite to the velocity of the wing
+* The wing stroke follows a sinusoidal pattern
 
 
 
