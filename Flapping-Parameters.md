@@ -28,6 +28,6 @@ As discussed in the documentation for the entire time dependent model, the angle
 The following equation is used to generate the stroke angle $\phi$ from the flapping frequency of the motor.
 
 \begin{equation}
-    $\phi = A sin(\omega t)$
+    \phi = A sin(\omega t)
 \end{equation}
 
