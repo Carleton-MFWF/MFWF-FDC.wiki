@@ -36,6 +36,6 @@ Where $A$ is the stroke amplitude and $\omega$ is the flapping frequency. Note t
 The following equation is used to generate the angle of attack $\alpha$ from the stroke angle. 
 
 \begin{equation}
-    \alpha = \alpha_w \frac{\dot\phi}{\dot\phi}
+    \alpha = - \alpha_w \frac{\dot\phi}{|\dot\phi|}
 \end{equation}
 
