@@ -7,7 +7,7 @@ The time dependent aerodynamic model simulates the flapping wings of the MFWF to
 
 ## Limitations
 asdf
-$ e = m*c^2 $
+$ e = mc^2 $
 
 ## Ports
 
