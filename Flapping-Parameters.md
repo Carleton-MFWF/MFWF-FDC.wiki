@@ -40,3 +40,4 @@ The following equation is used to generate the angle of attack $\alpha$ from the
 \end{equation}
 
 Where $\alpha_w$ is the absolute value of the angle of attack of the wings and $\dot\phi$ is the angular velocity of the wings. The result of this equation is that the angle of attack of the wings oscillates between $+\alpha_w$ and $-\alpha_w$ for the downstroke and upstroke respectively.
+
