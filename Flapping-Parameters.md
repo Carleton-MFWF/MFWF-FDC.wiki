@@ -31,7 +31,7 @@ The following equation is used to generate the stroke angle $\phi$ from the flap
     \phi = A sin(\omega t)
 \end{equation}
 
-Where $A$ is the stroke amplitude and $\omega$ is the flapping frequency. Note that in order to avoid discontinuities in the stroke angle of the wings, the inner product $\omega t$ is summed over time. 
+Where $A$ is the stroke amplitude and $\omega$ is the flapping frequency. Note that in order to avoid discontinuities in the stroke angle of the wings, the inner product $\omega t$ is summed over time in the model implementation.
 
 The following equation is used to generate the angle of attack $\alpha$ from the stroke angle. 
 
