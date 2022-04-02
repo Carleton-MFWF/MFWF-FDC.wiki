@@ -39,3 +39,4 @@ The following equation is used to generate the angle of attack $\alpha$ from the
     \alpha = - \alpha_w \frac{\dot\phi}{|\dot\phi|}
 \end{equation}
 
+Where $\alpha_w$ is the absolute value of the angle of attack of the wings and $\dot\phi$ is the angular velocity of the wings.
