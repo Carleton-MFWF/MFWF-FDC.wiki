@@ -1,12 +1,13 @@
 # Time Dependent Model
 
 ## Description
-The time dependent aerodynamic model simulates the flapping wings of the MFWF to generate the aerodynamic forces and moments. 
+The time dependent aerodynamic model simulates the flapping wings of the MFWF to generate the aerodynamic forces and moments. These forces and moments are calculated at every timestep of the simulation, throughout each wing stroke. This allows the non-linear time-varying dynamics of flapping wing flight to be represented in the simulation environment.
 
+## Assumptions
+In order to model the aerodynamic behaviour of the MFWF's wings, a number of simplifying assumptions are made. The list of assumptions below represents the qualitative assumptions made that led to mathematical simplifications in the model.
+* The wings are rigid
+* The wings are rectangular (Note that this assumption is corrected by the Force Correction Factor)
 
-
-## Limitations
-asdf
 
 ## Ports
 
