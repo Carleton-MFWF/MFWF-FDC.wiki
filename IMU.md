@@ -33,4 +33,4 @@ Model approximating the [SparkFun 9DoF IMU (ICM-20948) ](https://learn.sparkfun.
 
 
 ## References
-[List of references]
+[ICM-20948 Datasheet](https://invensense.tdk.com/download-pdf/icm-20948-datasheet/)
