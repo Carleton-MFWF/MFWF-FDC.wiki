@@ -30,4 +30,4 @@
 [Any future work that needs to done]
 
 ## References
-[List of references]
+[ICM-20948 Datasheet](https://invensense.tdk.com/download-pdf/icm-20948-datasheet/)
