@@ -34,14 +34,17 @@ Model approximating the [SparkFun 9DoF IMU (ICM-20948) ](https://learn.sparkfun.
 3x1 vector of measured Euler angles of the MFWF with respect to the inertial frame in radians.
 
 ## Constants
-### `Orientation Bias Correction`
+### Orientation Bias Correction
 3x1 vector of Euler angles used to adjust the initial orientation error in the output of the IMU that should be zeroed from initial calibration. Will be removed in future. 
 
-### `ICM-20948 parameters`
+### ICM-20948 parameters
 Various parameters in the Simulink IMU block from specifications of the ICM-20948 for the accelerometer, gyroscope, and magnetometer from its technical datasheet. 
 
 ## Theory
-[Discussion of any theory used in model]
+The 9DOF IMU contains an accelerometer that measures linear acceleration, a gyroscope that measures angular velocity, and a magnetometer that measures the 3-axis strength of the Earth's magnetic field. The IMU block uses the actual linear acceleration, angular velocity, and the orientation of the MFWF to determine the simulated measured accelerometer, gyroscope, and magnetometer readings. These readings from the separate sensors are combined using the AHRS block to determine the MFWF's orientation and help correct for gyroscope drift.
+
+To determine the velocity and position of the flyer, the reading from the accelerometer is first corrected from the IMU block since additional gravitational acceleration is added and the whole vector is inverted in their implementation.  After correction, the acceleration is integrated twice using discrete integrators to find the velocity and position. Since the position is currently using dead reckoning, there is considerable drift from integration errors.
+
 
 ## Future Work
 * Fine Tuning of IMU parameters such as environment noise based on IMU sensor hardware experiments.
