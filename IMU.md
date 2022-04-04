@@ -47,7 +47,7 @@ To determine the velocity and position of the flyer, the reading from the accele
 
 
 ## Future Work
-* Fine Tuning of IMU parameters such as environment noise based on IMU sensor hardware experiments.
+* Fine tuning of IMU parameters such as environment noise based on IMU sensor hardware experiments.
 * Tuning error from IMU located off from centre of gravity when it becomes known from flyer setup. 
 * Investigate reason for initial orientation error.
 
