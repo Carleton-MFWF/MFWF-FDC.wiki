@@ -44,12 +44,16 @@ Flapping frequency gain for moments.
 
 ## Theory
 The model is separated into the `Forces` and `Moments` sub-blocks. The moment block will be described but the force block functions in the same manner.
+
 The moment block is made up of three lookup blocks for the pitch, roll, and yaw servos. 
 Each of these lookup blocks contains three lookup tables which are plots of the moments [Nmm] about the x, y, and z axes as a function of the servo command angle [deg].
 Currently these lookup tables use placeholder data approximated from experimental data for forces and torques generated from the KUBeetle-S.
 This data will be updated as data from our own experimental test stand is available. 
 
-The outputs of the lookup tables are then concatenated into a vector and multiplied by the flapping frequency adjustment. This adjustment is found by multiplying the flapping frequency by a constant gain. Currently this gain is set to 1/(23 Hz) since the data from the KUBeetle-S was performed at 23 Hz. This ensures the flapping frequency adjustment is correctly centered.
+The outputs of the lookup tables are then concatenated into a vector and multiplied by the flapping frequency adjustment. 
+This adjustment is found by multiplying the flapping frequency by a constant gain (`K_w_M`).
+Currently this gain is set to 1/(23 Hz) since the data from the KUBeetle-S was performed at 23 Hz.
+This ensures the flapping frequency adjustment is correctly centered.
 
 
 ## Future Work
