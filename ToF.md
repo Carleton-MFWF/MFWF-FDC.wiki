@@ -18,8 +18,6 @@ A simulation model of the VL53L1X Time of Flight (ToF) sensor which determines t
 3x1 vector of Euler angles of the MFWF with respect to the inertial frame in radians.
 
 ### Output
-#### [port label] - port name
-[port description]
 #### `z_I_meas` - Measured z [m]
 Measured distance to ground.
 
