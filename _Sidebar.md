@@ -17,7 +17,7 @@
             - [Wing Forces](Wing-Forces)
                 - [Left/Right Wing](Left/Right-Wing)
             - [Wing Moments](Wing-Moments)
-        - [Control Model](Control-Model)
+        - [Control Model](Aerodynamic-Control-Model)
     - [Rigid Body Model](Rigid-Body-Model)
 - [Sensors](Sensors)
     - [IMU](IMU)
