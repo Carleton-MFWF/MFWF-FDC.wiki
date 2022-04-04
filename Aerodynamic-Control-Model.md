@@ -49,7 +49,7 @@ Each of these lookup blocks contains three lookup tables which are plots of the 
 Currently these lookup tables use placeholder data approximated from experimental data for forces and torques generated from the KUBeetle-S.
 This data will be updated as data from our own experimental test stand is available. 
 
-The outputs of the lookup tables are then concatenated into a vector and muliplied 
+The outputs of the lookup tables are then concatenated into a vector and multiplied by the flapping frequency adjustment. This adjustment is found by multiplying the flapping frequency by a constant gain. Currently this gain is set to 1/(23 Hz) since the data from the KUBeetle-S was performed at 23 Hz. This ensures the flapping frequency adjustment is correctly centered.
 
 
 ## Future Work
