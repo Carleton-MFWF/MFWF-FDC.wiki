@@ -38,10 +38,12 @@ $$Z' = Z\cos{\theta}$$
 
 where $Z$ is the vertical position, $\theta$ is the second Euler angle representing off vertical tilt, and $Z`$ is the measured distance.
 
+Once this distance was found, it was constrained between 0 and the maximum range and then added to a random noise source due to environmental factors.
+
 ## Future work
 * Hardware testing to fine tune noise settings and determine effect of ground incident angle on measurement.
 * Addition of sensor offset from centre of gravity in modelling.
 * Addition of noise proportional to distance from ground to simulate sensor reaching max range. 
 
 ## References
-[List of references]
+[VL53L1X datasheet](https://www.st.com/en/imaging-and-photonics-solutions/vl53l1x.html)
