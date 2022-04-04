@@ -7,6 +7,7 @@ Approximation of servo motor controlled with a potentiometer for MFWF pitch, rol
 ## Limitations
 * Currently servo used to generate experimental data is a larger servo that will not be used in MFWF design.
 * Estimated transfer function contains section of overshoot not present in experimental data.
+* Assumes all servos have same response.
 
 ## Ports
 
