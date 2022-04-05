@@ -19,6 +19,7 @@
             - [Wing Moments](Wing-Moments)
         - [Control Model](Aerodynamic-Control-Model)
     - [Rigid Body Model](Rigid-Body-Model)
+        - [Angular Rates](Angular-Rates)
 - [Sensors](Sensors)
     - [IMU](IMU)
     - [ToF](ToF)
