@@ -1,18 +1,17 @@
 # Rigid Body Model
 
+## Description
 
-# Description
+## Limitations & Assumptions
 
-# Limitations & Assumptions
+## Ports
 
-# Ports
-   ## Inputs
+### Inputs
 
+### Outputs
 
-  ## Outputs
+## Constants
 
-# Constants
+## Theory
 
-# Theory
-
-# Future Work
+## Future Work
