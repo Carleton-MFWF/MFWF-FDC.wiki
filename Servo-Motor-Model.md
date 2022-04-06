@@ -12,11 +12,11 @@ Approximation of servo motor controlled with a potentiometer for MFWF pitch, rol
 ## Ports
 
 ### Input
-#### `target angle (deg)` - Target Angle
+#### `angle_tgt` - Target Angle [deg]
 Target rotational position of the servo motor in degrees.
 
 ### Output
-#### `actual angle (deg)` - Actual Angle
+#### `angle` - Actual Angle [deg]
 Current rotational position of the servo motor in degrees.
 
 ## Constants
