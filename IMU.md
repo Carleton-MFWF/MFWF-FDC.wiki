@@ -1,5 +1,5 @@
 # Inertial Measurement Unit (IMU)
-
+![](img/IMU)
 ## Description
 Model approximating the [SparkFun 9DoF IMU (ICM-20948) ](https://learn.sparkfun.com/tutorials/sparkfun-9dof-imu-icm-20948-breakout-hookup-guide) which will be used to determine the XY position and velocity and  the attitude and angular rates of the flyer. The model uses the IMU and Attitude and Heading Reference System (AHRS) Simulink blocks to simulate our sensor. 
 
