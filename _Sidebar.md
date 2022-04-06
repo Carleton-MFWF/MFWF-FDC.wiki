@@ -3,7 +3,7 @@
 **General**
 - [Source Control](Source-Control)
 - [MATLAB / Simulink Style Guide](MATLAB---Simulink-Style-Guide)
-- [Creating-Wiki-Page](Creating-Wiki-Page)
+- [Creating Wiki Page](Creating-Wiki-Page)
 
 **Models**
 - [Model Page Template](Model-Page-Template)
