@@ -29,5 +29,7 @@
 - [Reference](Reference)
 - [Visualization](Visualization)
 
+**Utilities**
+[Servo Modelling](Servo-Modelling)
 
 
