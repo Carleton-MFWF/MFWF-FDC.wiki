@@ -1,5 +1,6 @@
 # Time of Flight (ToF) Sensor
 
+![](img/ToF.png)
 ## Description
 A simulation model of the VL53L1X Time of Flight (ToF) sensor which determines the distance of the MFWF to the ground. 
 
