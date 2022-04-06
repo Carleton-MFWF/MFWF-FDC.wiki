@@ -33,7 +33,7 @@ Sensor sample time.
 
 Currently the model uses the actual position of the MFWF in the simulation to find the distance from the bottom of the flyer to the ground. Using the orientation and the flyer's vertical position, the sensor's distance to ground can be found using
 
-$$Z = Z'\cos{\theta}$$
+$$Z' = Z\cos{\theta}$$
 
 where $Z$ is the vertical position, $\theta$ is the second Euler angle representing off vertical tilt, and $Z`$ is the measured distance.
 
