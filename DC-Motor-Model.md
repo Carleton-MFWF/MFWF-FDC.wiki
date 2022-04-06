@@ -9,12 +9,12 @@ Approximation of DC motor with electronic speed controller (ESC) that takes a ta
 ## Ports
 
 ### Input
-#### `flapping_freq_tgt (rad/s)` - Flapping frequency target
+#### `flappingFreq_tgt` - Flapping frequency target [rad/s]
 Controller targeted flapping frequency in rad/s.
 
 
 ### Output
-#### `flapping_freq_tgt (rad/s)` - Flapping frequency
+#### `flappingFreq` - Flapping frequency [rad/s]
 Actual flapping frequency response from DC motor in rad/s.
 
 ## Constants
