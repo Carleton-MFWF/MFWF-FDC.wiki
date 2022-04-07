@@ -1,6 +1,7 @@
 [Home](Home)
 
 **General**
+- [Known Issues](Known-Issues)
 - [Source Control](Source-Control)
 - [MATLAB / Simulink Style Guide](MATLAB---Simulink-Style-Guide)
 - [Creating Wiki Page](Creating-Wiki-Page)
