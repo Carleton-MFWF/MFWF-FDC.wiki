@@ -32,7 +32,7 @@ Sensor sample time.
 
 ## Theory
 
-![ToF measurement](img/tof_meas.png)
+![ToF measurement](img/tof-meas.png)
 
 Currently the model uses the actual position of the MFWF in the simulation to find the distance from the bottom of the flyer to the ground. Using the orientation and the flyer's vertical position, the sensor's distance to ground can be found using
 
