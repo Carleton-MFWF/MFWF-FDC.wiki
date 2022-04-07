@@ -43,9 +43,9 @@ Coefficient Lift and Drag:
 ### Cycle Averaging Force
 ![CAF](img/cycle_avg_force.png)
 
-![CAF1](force_vs_AoA.png)
+![CAF1](img/force_vs_AoA.png)
 ###  Cycle Averaging Moment
-![CAM](cycle_avg_moment.png)
+![CAM](img/cycle_avg_moment.png)
 
 ## Theory
 This year work is relative on the Oppenheimer's article. All the function can find from the Oppenheimer's article. The code already posted in github.
