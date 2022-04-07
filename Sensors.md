@@ -40,4 +40,4 @@ Measured attitude of MFWF using Euler angles. Values in rad.
 Measured angular rates of MFWF in body frame. Values in rad/s.
 
 ## Future Work
-[Any future work that needs to done]
+* Additions of filters and sensor fusion to reduce measurement errors.
