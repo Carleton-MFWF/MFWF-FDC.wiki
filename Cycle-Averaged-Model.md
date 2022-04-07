@@ -47,3 +47,8 @@ Coefficient Lift and Drag:
 ###  Cycle Averaging Moment
 ![CAM](https://user-images.githubusercontent.com/57845696/162306648-2d435b9a-caf7-47b4-bbfd-f4d8844bfeb7.png)
 
+## Future Work
+
+We should have our own coefficient lift and drag in the future.​
+
+The formula also needs to be improved according to the project.
