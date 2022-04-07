@@ -38,7 +38,7 @@ Currently the model uses the actual position of the MFWF in the simulation to fi
 
 $$Z'' = \frac{Z}{\cos{\theta}\cos{\phi}}$$
 
-where $Z$ is the vertical position, $\theta$ is the second Euler angle representing off vertical tilt, and $Z`$ is the measured distance.
+where $Z$ is the vertical position, $\theta$ is the Euler angle representing pitch, $\phi$ is the second Euler angle representing roll, and $Z`'$ is the measured distance.
 
 Once this distance was found, it was constrained between 0 and the maximum range and then added to a random noise source due to environmental factors.
 
