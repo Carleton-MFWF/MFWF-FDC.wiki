@@ -17,11 +17,9 @@ wing root.
 
 **CL and CD**: The lift and drag coefficients
 
-**Delta_RW and Delta_LW**: Left and right wing upstroke split-cycle
-parameters.
+**Delta_RW and Delta_LW**: Left and right wing upstroke split-cycle parameters.
 
-**Sigma_RW and Sigma_LW**: Left and right wing downstroke split-cycle
-parameters.
+**Sigma_RW and Sigma_LW**: Left and right wing downstroke split-cycle parameters.
 
 **DeltaA_RW and DeltaA_LW**: Left and right wing amplitude adjustment terms.
 
@@ -34,6 +32,14 @@ parameters.
 **w**: The vehicle width.
 
 ## Test
+### Setting Variables
+The wing amplitude adjustment, wing bias, split cycle upstroke and split cycle down stroke will set the input value to zero.
+
+The input alpha number is pi/4 and the omega input is 60*pi.
+
+Coefficient Lift and Drag:
+![CLCD](https://user-images.githubusercontent.com/57845696/162309562-936961c8-39be-45f2-815e-a021b68f9d80.png)
+
 ### Cycle Averaging Force
 ![CAF](https://user-images.githubusercontent.com/57845696/162306368-47777242-7fb2-44b8-8383-771be049c584.png)
 
