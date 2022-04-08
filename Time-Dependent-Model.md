@@ -5,6 +5,12 @@ The time dependent aerodynamic model simulates the flapping wings of the MFWF to
 
 ## Limitations and Assumptions
 In order to model the aerodynamic behaviour of the MFWF's wings, a number of simplifying assumptions are made. The list of assumptions below represent the qualitative assumptions made that led to mathematical simplifications in the model.
+\[
+\begin{align}
+& The wings are rigid \\
+& The wings are rectangular (Note that this assumption is corrected by the Force Correction Factor)
+\end{align}
+\]
 * The wings are rigid
 * The wings are rectangular (Note that this assumption is corrected by the Force Correction Factor)
 * Angle of attack is constant along the wing, only changing its sign at the upstroke/downstroke transition
