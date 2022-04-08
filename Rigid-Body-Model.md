@@ -13,22 +13,22 @@ Very little/negligible inertia coupling between wing and body of MFWF.
 ## Ports
 
 ### Inputs
-1- Aerodynamic Forces - {F_aero(N)}
-2- Aerodynamic Moments- {M_aero(Nm)}
+ #### 1- `Aerodynamic Forces` - {F_aero(N)}
+ #### 2- `Aerodynamic Moments`- {M_aero(Nm)}
 
 ### Outputs
-1- acceleration of flyer - {abx aby abz}
-2- velocity of flyer     - {Vbx Vby Vbz}
-3- Euler Rates           - {Euler_rates}
-4- Body angular rates    - {p, q, r}
-5- Euler Angles          - {Euler angles (phi theta psi)}
-6- Position of flyer in inertial frame -{Xbi Ybi Zbi}
-7- Velocity of flyer in inertial frame - {Vxi Vyi Vzi}
-8- Angular acceleration -{ang_accl}
+ #### 1- `acceleration of flyer` - {abx aby abz}
+####  2- `velocity of flyer`     - {Vbx Vby Vbz}
+####  3- `Euler Rates`           - {Euler_rates}
+####  4- `Body angular rates`    - {p, q, r}
+####  5- `Euler Angles`          - {Euler angles (phi theta psi)}
+####  6- `Position of flyer in inertial frame` -{Xbi Ybi Zbi}
+####  7- `Velocity of flyer in inertial frame` - {Vxi Vyi Vzi}
+####  8- `Angular acceleration` -{ang_accl}
 
 ## Constants
-1. Mass moment of inertia, I.
-2. Mass of flyer = 40 g
+####  1- `Mass moment of inertia` - I.
+####  2- `Mass of flyer`          - m
 
 
 ## Theory
