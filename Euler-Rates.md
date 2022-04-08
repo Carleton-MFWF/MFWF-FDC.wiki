@@ -1,1 +1,0 @@
-#### 1- `Aerodynamic Moments` - {M_aero(Nm)}
