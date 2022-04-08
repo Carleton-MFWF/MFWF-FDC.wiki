@@ -29,7 +29,7 @@ Very little/negligible inertia coupling between wing and body of MFWF.
 ## Constants
 1. Mass moment of inertia, I.
 2. Mass of flyer = 40 g
-3. 
+
 
 ## Theory
 The single rigid body dynamic model is utilized.
