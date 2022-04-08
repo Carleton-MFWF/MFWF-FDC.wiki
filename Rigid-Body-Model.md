@@ -13,24 +13,30 @@ Very little/negligible inertia coupling between wing and body of MFWF.
 ## Ports
 
 ### Inputs
-1- Aerodynamic Forces {F_aero(N)}
-2- Aerodynamic Moments {M_aero(Nm)}
+1- Aerodynamic Forces - {F_aero(N)}
+2- Aerodynamic Moments- {M_aero(Nm)}
 
 ### Outputs
-1- acceleration of flyer {abx aby abz}
-2- velocity of flyer {Vbx Vby Vbz}
-3- Euler Rates {Euler_rates}
-4- Body angular rates {p, q, r}
-5- Euler Angles {Euler angles (phi theta psi)}
-6- Position of flyer in inertial frame {Xbi Ybi Zbi}
-7- Velocity of flyer in inertial frame {Vxi Vyi Vzi}
-8- Angular acceleration {ang_accl}
+1- acceleration of flyer - {abx aby abz}
+2- velocity of flyer     - {Vbx Vby Vbz}
+3- Euler Rates           - {Euler_rates}
+4- Body angular rates    - {p, q, r}
+5- Euler Angles          - {Euler angles (phi theta psi)}
+6- Position of flyer in inertial frame -{Xbi Ybi Zbi}
+7- Velocity of flyer in inertial frame - {Vxi Vyi Vzi}
+8- Angular acceleration -{ang_accl}
 
 ## Constants
-1. Mass moment of inertia, I = (Ixx 0 0 ;0 Iyy 0; 0 0 Izz)
+1. Mass moment of inertia, I.
 2. Mass of flyer = 40 g
 3. 
 
 ## Theory
+The single rigid body dynamic model is utilized.
 
 ## Future Work
+The following assumptions should be modified in the rigid body model:
+1. Perfect plane of symmetry should only be applied to the x and z axis, the inertia tensor matrix (I) should include the y-axis.
+2. The inertia tensor matrix (I) can also be determined directly using MSC Adams simulation.
+3. The rotation matrix defining the Euler angles should be modified in adherence with the 3-2-1 Euler convention.  
+
