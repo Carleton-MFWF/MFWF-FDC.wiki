@@ -18,7 +18,7 @@ The body frame of the flyer is currently modelled geometrically as a "cubical" b
  #### 2- `Angular acceleration` -{angAccel(rad/s^2)}
 
 ## Constants
-####  1- `Mass moment of inertia` - I.
+####  1- `Mass moment of inertia` - {I}
 
 
 ## Theory
