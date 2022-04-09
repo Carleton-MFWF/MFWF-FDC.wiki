@@ -13,7 +13,7 @@ Geometrical singularities (angles not uniquely defined) at pitch angle of 90 deg
  #### `EulerAngles`- phi theta psi [rad]
 
 ### Outputs
- #### `EulerRates`- psi_dot theta_dot phi_dot [rad]
+ #### `EulerRates`- psi_dot theta_dot phi_dot [rad/s]
 
 ## Constants
 Not applicable
