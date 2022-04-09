@@ -14,7 +14,7 @@ No specific limitations are applicable to this subsystem.
  #### `Vb`- Rigid Body Velocity
 
 ### Outputs
- #### `Ab'` - Rigid Body Acceleration(rad/s)
+ #### `Ab'` - Rigid Body Acceleration [rad/s]
  #### `Vb'`- Rigid Body Velocity
  
 ## Constants
