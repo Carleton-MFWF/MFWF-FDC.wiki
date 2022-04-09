@@ -36,6 +36,8 @@ Where
     r^{CP} = r_{CG}^{WR} + r_{WR}^{CP}
 \end{equation}
 
+See the Maple script calculating the centre of pressure for more information.
+
 ## Future Work 
 The primary work required to improve the moment generation is to update the location of the centre of pressure of the wing. Currently, the assumption is that the centre of pressure is located at the middle of the wing. This assumption is incorrect and was made to expedite implementation. The true centre of pressure of the wing should be found and implemented into the model.
 
