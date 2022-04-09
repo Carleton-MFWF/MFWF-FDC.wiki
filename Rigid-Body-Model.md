@@ -1,7 +1,7 @@
 # Rigid Body Model
 
 ## Description
-The rigid body model basically enables a six degree of freedom movement of the flyer in motion. By adapting the single rigid body dynamic model, the equations of motion are implemented in SIMULINK to obtain the the position, velocity and acceleration of the flyer, using the aerodynamic forces and moment as input. This section gives an overview of the rigid body model architecture.
+The rigid body model basically enables a six degree of freedom movement of the flyer in motion. By adapting the single rigid body dynamic model, the equations of motion are implemented in SIMULINK to obtain the the position, velocity and acceleration of the flyer, using the aerodynamic forces and moment as input. This section gives an overview of the rigid body model architecture [1] [2].
 
 ## Limitations & Assumptions
 The currently implemented rigid model is valid for a 2-winged micro flapping wing flyer with a wing-to-body mass ratio less than 5.6%.
@@ -31,7 +31,7 @@ Very little/negligible inertia coupling between wing and body of MFWF.
 ####  2- `mfwfMass(kg)`        - {m}
 
 ## Theory
-The single rigid body dynamic model is utilized.
+The single rigid body dynamic model is utilized [2].
 
 ## Future Work
 The following assumptions should be modified in the rigid body model:
@@ -41,5 +41,6 @@ The following assumptions should be modified in the rigid body model:
 
 ## References
 [1] David B.Doman, Michael W.Oppenheimer, David O.Sigthorsson: Dynamics and Control of a Minimally Actuated Biomimetic Vehicle: Part II-Control. AIAA 2009-6160, AIAA Guidance, Navigation, and Control Conference, 10-13 August 2009.
+
 [2] J.V Caetano: Rigid-body Kinematics Versus Flapping Kinematics of a Flapping Wing Micro Air Vehicle. Published by Control and Simulation Department, Aerospace Faculty, Delft Netherlands, 2015. 
 
