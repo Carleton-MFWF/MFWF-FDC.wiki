@@ -19,9 +19,12 @@ Geometrical singularities (angles not uniquely defined) at pitch angle of 90 deg
 Not applicable
 
 ## Theory
-Rigid Body Kinematics {See Analytical Mechanics of Space Systems by Hanspeter Schaub and John L. Junkins} 
+Rigid Body Kinematics [1]
 
 ## Future Work
 1. Special attention should be paid to the naming convention of Euler angles with respect to the x-axis and z-axis used in defining the rotation matrix from the body frame to the inertial frame.
-2. Elimination of the geometrical singularity can be achieved by adopting quaternions (derivation can be obtained directly from "rigid_body_dynamics_roughwork" document currently stored in MFWF google drive. Alternatively, see "Analytical Mechanics of Space Systems" by Hanspeter Schaub and John L. Junkins, also uploaded to the MFWF google drive.  
+2. Elimination of the geometrical singularity can be achieved by adopting quaternions (derivation can be obtained directly from "rigid_body_dynamics_roughwork" document currently stored in MFWF google drive. 
+
+## References
+[1] Hanspeter Schaub and John L. Junkins: Analytical Mechanics of Space Systems. Published by AIAA Education Series, Second edition.
  
