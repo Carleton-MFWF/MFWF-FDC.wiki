@@ -9,13 +9,13 @@ The body frame of the flyer is currently modelled geometrically as a "cubical" b
 ## Ports
 
 ### Inputs
- #### `M_aero` - Aerodynamic Moments [`Nm`]
+ #### `M_aero` - Aerodynamic Moments [Nm]
  #### `momentOfInertia` - I
- #### `angVel_in` - Angular velocity [`rad/s`]
+ #### `angVel_in` - Angular velocity [rad/s]
 
 ### Outputs
- #### `angVel_out` - body angular velocity [`rad/s`]
- #### `angAccel` -Angular acceleration [`rad/s^2`]
+ #### `angVel_out` - body angular velocity [rad/s]
+ #### `angAccel` -Angular acceleration [rad/s\^2]
 
 ## Constants
 #### `momentOfInertia` - I
