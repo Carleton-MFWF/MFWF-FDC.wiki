@@ -27,8 +27,15 @@ The primary assumption of this model is that the centre of pressure of the wing 
 Described in [1], the fundamental equation used to develop the moments in the body frame is as follows.
 
 \begin{equation}
-    \mathbf{M^{B}} = \mathbf{r^{CP}} \times \mathbf{F^{WR}}
+    M^{B} = r^{CP} \times F^{WR}
 \end{equation}
+
+Where 
+
+\begin{equation}
+    r^{CP} = r_{CG}^{WR} + r_{WR}^{CP}
+\end{equation}
+    
 
 
 
