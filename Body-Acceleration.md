@@ -8,14 +8,14 @@ No specific limitations are applicable to this subsystem. However, corresponding
 ## Ports
 
 ### Inputs
- #### `F_aero(N)` - Aerodynamic Forces
- #### `mfwfMass`- mass of flyer
- #### `w`- body angular rates(rad/s)
- #### `R_I_B` - Rotation matrix from inertial frame to body frame
- #### `Vb`- Rigid Body Velocity
+#### `F_aero(N)` - Aerodynamic Forces
+#### `mfwfMass`- mass of flyer
+#### `w`- body angular rates(rad/s)
+#### `R_I_B` - Rotation matrix from inertial frame to body frame
+#### `Vb`- Rigid Body Velocity
 
 ### Outputs
- #### `Ab` - body acceleration(rad/s)
+#### `Ab` - body acceleration(rad/s)
  
 ## Constants
 ####  `g` - acceleration due to gravity
