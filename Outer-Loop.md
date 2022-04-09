@@ -34,11 +34,14 @@ Will forward into the inner loop
 [port description]
 
 ## Constants
-### [constant name]
-[constant decription]
-
+### [9.81]-[weight, gravity feedforward]
+The acceleration the flyer need to counter gravity.
+### [12.23]
+The linear relationship between acceleration and flapping frequency. This constant is got by using he flapping frequency for the flyer to hover (19.1 Hz), and divide it by the hover acceleration (9.81). 
 ## Theory
-[Discussion of any theory used in model]
+[Altitude Control]
+<img width="631" alt="image" src="https://user-images.githubusercontent.com/93144388/162552680-a4ebb0a7-976f-4217-9c5e-9d331726d609.png">
+
 
 ## Future Work
 [Any future work that needs to done]
