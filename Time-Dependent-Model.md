@@ -38,3 +38,4 @@ The architecture of this model leaves room for many improvements that can increa
 * Improvements to the free-stream velocity. Since the free-stream velocity is modelled as equal and opposite to the wing velocity, the effects of external gusts and perturbations to the air around the flyer cannot be captured in the simulation. We recommend an examination into ways that this can be improved. Our team attempted to include this in the simulation initially, by using the wing velocity as implemented by Sigthorsson, Oppenheimer and Doman [1]. There was difficulty in this implementation and so a simplified approach was chosen.
 
 ## References
+[1] Sigthorsson, Oppenheimer, Doman; (2012). Flapping wing micro air vehicle aerodynamic modeling including flapping and rigid body velocity. 50th AIAA Aerospace Sciences Meeting Including the New Horizons Forum and Aerospace Exposition
