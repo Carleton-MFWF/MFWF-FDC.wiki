@@ -10,7 +10,7 @@ No specific limitations are applicable to this subsystem.
  #### `Ab` - body acceleration [rad/s\^2]
  #### `R_I_B`- rotation matrix from inertial frame to body frame
  #### `R_B_I`- rotation matrix from body frame to inertial frame
- #### `inertialPosition` - {Position of flyer in inertial frame
+ #### `inertialPosition` - Position of flyer in inertial frame
  #### `Vb`- Rigid Body Velocity
 
 ### Outputs
