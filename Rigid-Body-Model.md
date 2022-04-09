@@ -39,3 +39,7 @@ The following assumptions should be modified in the rigid body model:
 2. The inertia tensor matrix (I) can also be determined directly using MSC Adams simulation.
 3. The rotation matrix defining the Euler angles should be modified in adherence with the 3-2-1 Euler convention.  
 
+## References
+[1] David B.Doman, Michael W.Oppenheimer, David O.Sigthorsson: Dynamics and Control of a Minimally Actuated Biomimetic Vehicle: Part II-Control. AIAA 2009-6160, AIAA Guidance, Navigation, and Control Conference, 10-13 August 2009.
+[2] J.V Caetano: Rigid-body Kinematics Versus Flapping Kinematics of a Flapping Wing Micro Air Vehicle. Published by Control and Simulation Department, Aerospace Faculty, Delft Netherlands, 2015. 
+
