@@ -1,7 +1,7 @@
 # Body Angular Rates
 
 ## Description
-The body angular rates otherwise known as the body angular velocity simply defines the rotational motion of the flyer while in-flight. 
+The body angular rates otherwise known as the body angular velocity simply defines the rotational motion of the flyer while in-flight. This is basically the implementation of "moment" equation of motion.
 
 ## Limitations & Assumptions
 The body frame of the flyer is currently modelled geometrically as a "cubical" block element which is not the most accurate description of geometry of flyer. Also, perfect plane of symmetry about the x, y and z axes. Both assumptions only impacts the inertia tensor matrix.
