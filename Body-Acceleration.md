@@ -1,1 +1,27 @@
-dejv
+## Description
+The 
+
+## Limitations & Assumptions
+The body frame of the flyer is currently modelled geometrically as a "cubical" block element which is not the most accurate description of geometry of flyer. Also, perfect plane of symmetry about the x, y and z axes. Both assumptions only impacts the inertia tensor matrix.
+
+## Ports
+
+### Inputs
+ #### 1- `Aerodynamic Forces` - {F_aero(N)}
+ #### 2- `Mass moments of Inertia`- {I} 
+ #### 3- `Angular velocity` - {angVel_in(rad/s)}
+
+### Outputs
+ #### 1- `body angular velocity` - {angVel_out(rad/s)}
+ #### 2- `Angular acceleration` -{angAccel(rad/s^2)}
+
+## Constants
+####  1- `Mass moment of inertia` - {I}
+
+
+## Theory
+Newton's 2nd law (aircraft) equations of motion. 
+
+## Future Work
+The following assumptions should be modified in the body angular rates:
+1. The inertia tensor matrix should be re-estimated, assuming perfect plant of symmetry about the x and z only.  
