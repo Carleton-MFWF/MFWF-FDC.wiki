@@ -27,7 +27,7 @@ There were multiple assumptions made in the generation of the force equations in
 #### `wingDef` - The parameter used to define the wing, 1 for the left wing and -1 for the right wing
 
 ## Theory
-The theory used to develop this model is blade-element theory as described by Sigthorsson, Oppenheimer and Doman [1] as well as the coefficient of lift and drag from Sane and Dickinson [2].
+The theory used to develop this model is blade-element theory as described by Sigthorsson, Oppenheimer and Doman [1] as well as the coefficient of lift and drag from Sane and Dickinson [2]. Also refer to the Maple files in the repository for the derivation steps.
 
 ## Future Work
 The future work for this model is outlined in the documentation for the time-dependent model.
