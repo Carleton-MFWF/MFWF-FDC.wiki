@@ -1,4 +1,4 @@
-# [Outer Loop]
+# Outer Loop
 
 ## Description
 [A square root controller, a constant frequency line ,and the position error in X and Y.  ]
