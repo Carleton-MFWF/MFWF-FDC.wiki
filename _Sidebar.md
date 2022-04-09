@@ -23,6 +23,7 @@
     - [Rigid Body Model](Rigid-Body-Model)
         - [Angular Rates](Angular-Rates)
         - [Euler Rates](Euler-Rates)
+        - [Body Acceleration](Body Acceleration)
 - [Sensors](Sensors)
     - [IMU](IMU)
     - [ToF](ToF)
