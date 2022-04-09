@@ -1,7 +1,7 @@
 # Rigid Body Model
 
 ## Description
-The rigid body model basically enables a six degree of freedom movement of the flyer in motion. By adapting the single rigid body dynamic model, the equations of motion are implemented in SIMULINK to obtain the the position, velocity and acceleration of the flyer, using the aerodynamic forces and moment as input. 
+The rigid body model basically enables a six degree of freedom movement of the flyer in motion. By adapting the single rigid body dynamic model, the equations of motion are implemented in SIMULINK to obtain the the position, velocity and acceleration of the flyer, using the aerodynamic forces and moment as input. This section gives an overview of the rigid body model architecture.
 
 ## Limitations & Assumptions
 The currently implemented rigid model is valid for a 2-winged micro flapping wing flyer with a wing-to-body mass ratio less than 5.6%.
@@ -13,23 +13,22 @@ Very little/negligible inertia coupling between wing and body of MFWF.
 ## Ports
 
 ### Inputs
- #### 1- `Aerodynamic Forces` - {F_aero(N)}
- #### 2- `Aerodynamic Moments`- {M_aero(Nm)}
+ #### 1- `F_aero(N)` - {Aerodynamic Forces}
+ #### 2- `M_aero(Nm)`- {Aerodynamic Moments(Nm)}
 
 ### Outputs
- #### 1- `acceleration of flyer` - {abx aby abz}
-####  2- `velocity of flyer`     - {Vbx Vby Vbz}
-####  3- `Euler Rates`           - {Euler_rates}
-####  4- `Body angular rates`    - {p, q, r}
-####  5- `Euler Angles`          - {Euler angles (phi theta psi)}
-####  6- `Position of flyer in inertial frame` -{Xbi Ybi Zbi}
-####  7- `Velocity of flyer in inertial frame` - {Vxi Vyi Vzi}
-####  8- `Angular acceleration` -{ang_accl}
+ #### 1- `abx aby abz` - {acceleration of flyer}
+ ####  2- `Vbx Vby Vbz` - {velocity of flyer}
+ ####  3- `Euler_rates` - {Euler Rates}
+ ####  4- `p q r`  - {Body angular rates}
+ ####  5- `Euler Angles`          - {Euler angles (phi theta psi)}
+ ####  6- `Xb' Yb' Zb'` -{Position of flyer in inertial frame}
+ ####  7- `Vx' Vy' Vz'` - {Velocity of flyer in inertial frame}
+ ####  8- `ang_accl` -{Angular acceleration}
 
 ## Constants
-####  1- `Mass moment of inertia` - I.
-####  2- `Mass of flyer`          - m
-
+####  1- `massmomentOfInertia` - {I}
+####  2- `mfwfMass(kg)`        - {m}
 
 ## Theory
 The single rigid body dynamic model is utilized.
