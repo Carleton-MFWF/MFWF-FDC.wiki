@@ -9,11 +9,11 @@ Geometrical singularities (angles not uniquely defined) at pitch angle of 90 deg
 ## Ports
 
 ### Inputs
- #### 1- `w` - body angular rates, p q r (rad/s)
- #### 2- `EulerAngles`- phi theta psi (rad)
+ #### `w` - body angular rates, p q r [rad/s]
+ #### `EulerAngles`- phi theta psi [rad]
 
 ### Outputs
- #### 2- `EulerRates`- psi_dot theta_dot phi_dot (rad)
+ #### `EulerRates`- psi_dot theta_dot phi_dot [rad]
 
 ## Constants
 Not applicable
