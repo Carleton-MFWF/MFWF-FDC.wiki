@@ -23,5 +23,5 @@ Rigid Body Kinematics {See Analytical Mechanics of Space Systems by Hanspeter Sc
 
 ## Future Work
 1. Special attention should be paid to the naming convention of Euler angles with respect to the x-axis and z-axis used in defining the rotation matrix from the body frame to the inertial frame.
-2. Elimination of the geometrical singularity can be achieved by adopting quaternions (derivation can be obtained directly from "rigid_body_dynamics_roughwork" document currently stored in MFWF google drive. Alternatively, see "Analytical Mechanics of Space Systems" by Hanspeter Schaub and John L. Junkins, also uploaded to google drive.  
+2. Elimination of the geometrical singularity can be achieved by adopting quaternions (derivation can be obtained directly from "rigid_body_dynamics_roughwork" document currently stored in MFWF google drive. Alternatively, see "Analytical Mechanics of Space Systems" by Hanspeter Schaub and John L. Junkins, also uploaded to the MFWF google drive.  
  
