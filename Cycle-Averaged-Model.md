@@ -55,3 +55,6 @@ This year work is relative on the Oppenheimer's article. All the function can fi
 We should have our own coefficient lift and drag in the future.​
 
 The formula also needs to be improved according to the project.
+
+## 
+<div class="csl-entry">Oppenheimer, M. W., Doman, D. B., &#38; Sigthorsson, D. O. (2010). Dynamics and control of a biomimetic vehicle using biased wingbeat forcing functions: Part I - Aerodynamic model. <i>48th AIAA Aerospace Sciences Meeting Including the New Horizons Forum and Aerospace Exposition</i>, <i>January</i>. https://doi.org/10.2514/6.2010-1023</div>
