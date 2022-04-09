@@ -2,15 +2,16 @@
 
 ## Description
 Take in the control command from reference block and the current state from the rigid body model. Output will go the plant block. Also this is the part we need to import to Arduino.
+Made up of the [outer loop](Outer-Loop) and [inner loop](Inner-Loop).
 
 ### Input
-#### [C_in.control] - [Input Bus]
-[Command signals from reference]
-#### [C_in.sensor] - [Input Bus]
-[current from rigid body model]
+#### `C_in.control` - Control  input Bus
+Command signals from reference
+#### `C_in.sensor` - Sensor input Bus
+Measurements from sensor model
 
 ### Output
-#### [Cout] - [Output Bus]
+#### `Cout`- Output Bus
 Control output will be sent to plant block, and also to the visualization block.
 
 ## Theory
