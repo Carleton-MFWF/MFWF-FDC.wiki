@@ -1,3 +1,4 @@
+# Body Acceleration
 ## Description
 This section simply describes the implementation of force equation, to ensure translation of the flyer. 
 
