@@ -1,3 +1,4 @@
+# Ground
 ## Description
 This section simply describes addition of ground to the rigid body model to prevent the descent of the flyer at take-off. 
 
