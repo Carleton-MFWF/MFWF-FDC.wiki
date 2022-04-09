@@ -37,7 +37,7 @@ Where
 \end{equation}
 
 ## Future Work 
-The primary 
+The primary work required to improve the moment generation is to update the location of the centre of pressure of the wing. Currently, the assumption is that the centre of pressure is located at the middle of the wing. This assumption is incorrect and was made to expedite implementation. The true centre of pressure of the wing should be found and implemented into the model.
     
 
 
