@@ -7,10 +7,15 @@ Take the output of the outer loop and transfer them to control output. Then the 
 
 ## Output
 [control_output.flapping_freq]
+
 [control_output.pitch]
+
 [control_output.roll]
+
 [control_output.yaw]
+
 ## Theory
+
 
 ## Limitations
 
