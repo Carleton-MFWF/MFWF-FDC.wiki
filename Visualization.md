@@ -4,7 +4,7 @@
 Visualization of MFWF flight such as flyer flight path, controller output, and sensor output.
 Includes scope blocks in one consolidated place for viewing. Also includes 3D animation. 
 
-**Note:** 3D animation slows simulation considerably so only keep commented out when not in use).
+**Note:** 3D animation slows simulation considerably so only keep commented out when not in use.
 
 ## Ports
 
