@@ -1,27 +1,26 @@
 ## Description
-The 
+This section simply describes the implementation of force equation, to ensure translation of the flyer. 
 
 ## Limitations & Assumptions
-The body frame of the flyer is currently modelled geometrically as a "cubical" block element which is not the most accurate description of geometry of flyer. Also, perfect plane of symmetry about the x, y and z axes. Both assumptions only impacts the inertia tensor matrix.
+No specific limitations are applicable to this subsystem. However, corresponding changes in rigid model formulation would impact this subsystem. 
 
 ## Ports
 
 ### Inputs
- #### 1- `Aerodynamic Forces` - {F_aero(N)}
- #### 2- `Mass moments of Inertia`- {I} 
- #### 3- `Angular velocity` - {angVel_in(rad/s)}
+ #### 1- `F_aero(N)` - {Aerodynamic Forces}
+ #### 2- `mfwfMass`- {mass of flyer} 
+ #### 3- `w`- {body angular rates(rad/s)} 
+ #### 4- `R_I_B` - {Rotation matrix from inertial frame to body frame}
+ #### 5- `Vb`- {Rigid Body Velocity} 
 
 ### Outputs
- #### 1- `body angular velocity` - {angVel_out(rad/s)}
- #### 2- `Angular acceleration` -{angAccel(rad/s^2)}
-
+ #### 1- `Ab` - {body acceleration(rad/s)}
+ 
 ## Constants
-####  1- `Mass moment of inertia` - {I}
-
+####  1- `g` - {acceleration due to gravity}
 
 ## Theory
-Newton's 2nd law (aircraft) equations of motion. 
+Newton's 2nd law equations of motion. 
 
 ## Future Work
-The following assumptions should be modified in the body angular rates:
-1. The inertia tensor matrix should be re-estimated, assuming perfect plant of symmetry about the x and z only.  
+None required for this block.
