@@ -1,27 +1,17 @@
-# [Model Name]
+# [controller]
 
 ## Description
-[Breif description of model]
-
-## Limitations
-[Assumptions or limitations of model]
-## Ports
+[Take in the control command from reference block and the current state from the rigid body model. Output will go the plant block. Also this is the part we need to import to Arduino]
 
 ### Input
-#### [port label] - [port name]
-[port description]
-#### [port label] - [port name]
-[port description]
+#### [C_in.control] - [port name]
+[Command signals from reference]
+#### [C_in.sensor] - [port name]
+[current from rigid body model]
 
 ### Output
-#### [port label] - port name
-[port description]
-#### [port label] - port name
-[port description]
-
-## Constants
-### [constant name]
-[constant decription]
+#### [Cout] - port name
+[Control output will be sent to plant block, and also to the visualization block]
 
 ## Theory
 [Discussion of any theory used in model]
