@@ -18,7 +18,7 @@ Take the output of the outer loop and transfer them to control output. Then the 
 [control_output.yaw]
 
 ## Theory
-
+Transfer desired x,y position to desired pitch and roll angles. Then get the angle error between desired angle and current angle, then pass this error message to servo model. Yaw angle was consider as an  input value directly inputted from the operator, and will also be used in the transformation between position and pitch, roll angles.
 
 ## Limitations
 
