@@ -7,6 +7,8 @@ Take the output of the outer loop and transfer them to control output. Then the 
 
 [Port number 3]-[xy_cmd]
 
+[control.phi]-[yaw angle command]
+
 [Sensors]
 ## Output
 [control_output.flapping_freq]
