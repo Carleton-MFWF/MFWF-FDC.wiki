@@ -3,6 +3,7 @@
 ## Description
 The user interface (UI) allows a user to programmatically interact with the top level of the model and control the configuration used for the simulation.
 
+The UI is a matlab app that can be found inside the UI folder in the project repo. it can be directly run by right clicking and selecting run, or it can be run through the App Designer.
 ## Limitations
 Currently the limitation of the UI is that if a feature was not created with programmatic control, it will need to be updated in order for a new feature to be added to the UI.
 
