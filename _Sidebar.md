@@ -33,7 +33,7 @@
    - [Inner Loop](Inner-Loop)
 - [Reference](Reference)
 - [Visualization](Visualization)
-- [User Interface](User Interface)
+- [User Interface](https://github.com/Carleton-MFWF/MFWF-FDC/wiki/User-Interface)
 
 **Utilities**
 
